@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-28T05:08:47.848628+00:00",
-  "item_count": 136,
+  "generated_at": "2026-11-28T16:26:47.101456+00:00",
+  "item_count": 137,
   "items": [
+    {
+      "id": "1aabbda500c80be8",
+      "title": "Two AR-15 Ban Cases at the Supreme Court — What's Next?",
+      "link": "https://www.youtube.com/watch?v=FO0JKklLfuc",
+      "published": "2026-11-28T14:36:14+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Two AR-15 Ban Cases at the Supreme Court — What's Next?"
+    },
     {
       "id": "68ab0e32f4b1abd9",
       "title": "Supreme Court Issues Emergency Election Denial Order With Major Nationwide Implications!",
@@ -12,6 +23,17 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Supreme Court Issues Emergency Election Denial Order With Major Nationwide Implications!"
+    },
+    {
+      "id": "bd541317844cb5ff",
+      "title": "Preventing Pretrial Gun Purchases Act",
+      "link": "https://www.congress.gov/bill/119th-congress/hr/4173",
+      "published": "2026-11-28T00:00:00+00:00",
+      "source_id": "congress-gov",
+      "source_name": "Congress.gov",
+      "source_type": "primary_legal",
+      "category": "Legislation",
+      "tldr": "Latest action: Referred to the House Committee on the Judiciary."
     },
     {
       "id": "88a5b54bb1f87a29",
@@ -584,17 +606,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Huge Ruling Finds NFA Unconstitutional & Blocks Suppressor Restrictions! State Bans Now Targeted!"
-    },
-    {
-      "id": "791bf8027a7e2a4c",
-      "title": "Gun Control COLLAPSES as State AG Agrees to Injunction!",
-      "link": "https://www.youtube.com/watch?v=bVkkJnFLDv4",
-      "published": "2026-11-20T22:17:16+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Gun Control COLLAPSES as State AG Agrees to Injunction!"
     },
     {
       "id": "fca9934d46910bf5",
