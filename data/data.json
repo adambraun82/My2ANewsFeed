@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-04T19:57:34.567122+00:00",
+  "generated_at": "2026-12-05T02:11:03.232805+00:00",
   "item_count": 134,
   "items": [
+    {
+      "id": "62bf01f880bd28ca",
+      "title": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!",
+      "link": "https://www.youtube.com/watch?v=DZYDNOjoSAc",
+      "published": "2026-12-05T01:00:01+00:00",
+      "source_id": "armed-scholar",
+      "source_name": "Armed Scholar",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!"
+    },
+    {
+      "id": "7dc00c9fdec95a56",
+      "title": "SCOTUS Likely to Go Big in AR-15 Ban Case",
+      "link": "https://www.youtube.com/shorts/P30UGh6BAaA",
+      "published": "2026-12-05T00:55:54+00:00",
+      "source_id": "the-reload-youtube",
+      "source_name": "The Reload (YouTube)",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "SCOTUS Likely to Go Big in AR-15 Ban Case"
+    },
+    {
+      "id": "5dce280cdad9c17c",
+      "title": "How Justice Barrett's Comments Get to 5 Votes Against AR Bans",
+      "link": "https://www.youtube.com/shorts/dNUQJYCbYLE",
+      "published": "2026-12-05T00:20:17+00:00",
+      "source_id": "the-reload-youtube",
+      "source_name": "The Reload (YouTube)",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "How Justice Barrett's Comments Get to 5 Votes Against AR Bans"
+    },
+    {
+      "id": "27f2e3cd45179eec",
+      "title": "SCOTUS Probably Tosses AR-15 Bans By 6-3",
+      "link": "https://www.youtube.com/shorts/r1PIQ5gtUKE",
+      "published": "2026-12-05T00:03:35+00:00",
+      "source_id": "the-reload-youtube",
+      "source_name": "The Reload (YouTube)",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "SCOTUS Probably Tosses AR-15 Bans By 6-3"
+    },
+    {
+      "id": "8b586acb01facba0",
+      "title": "Virginia, Show Your Work: Which Law Fell Short? #Shorts",
+      "link": "https://www.youtube.com/shorts/mUMxZCaZrNM",
+      "published": "2026-12-04T22:42:50+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Virginia, Show Your Work: Which Law Fell Short? #Shorts"
+    },
+    {
+      "id": "7245bf800e548227",
+      "title": "Behind The Scenes: What It REALLY Costs To Fight For The 2A",
+      "link": "https://www.youtube.com/watch?v=FyQorwoC5BE",
+      "published": "2026-12-04T21:45:27+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "Behind The Scenes: What It REALLY Costs To Fight For The 2A"
+    },
+    {
+      "id": "c04fb52b5b46e763",
+      "title": "AR bans argued before United States Supreme Court",
+      "link": "https://saf.org/ar-bans-argued-before-united-states-supreme-court/",
+      "published": "2026-12-04T19:17:00+00:00",
+      "source_id": "saf",
+      "source_name": "Second Amendment Foundation",
+      "source_type": "org",
+      "category": "Court Case",
+      "tldr": "by Lee Williams The Unites States Supreme Court heard two challenges to bans of commonly owned rifles in Cook County, Illinois and Connecticut, Wednesday morning. Both of the cases were from the…"
+    },
     {
       "id": "7bac8aa8c08c9454",
       "title": "Scenes Inside and Outside the SCOTUS AR-15 Ban Oral Arguments",
@@ -685,28 +762,6 @@
       "tldr": "Supreme Court Issues 9-0 Unanimous Ruling Leading To Major Nationwide & Constitutional Implications!"
     },
     {
-      "id": "6c17758998366bcf",
-      "title": "The Fight for 18-20 Year Old Carry Rights Goes to Court!",
-      "link": "https://www.youtube.com/watch?v=ECm4Jg3MT6k",
-      "published": "2026-11-28T21:38:20+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "The Fight for 18-20 Year Old Carry Rights Goes to Court!"
-    },
-    {
-      "id": "1aabbda500c80be8",
-      "title": "Two AR-15 Ban Cases at the Supreme Court — What's Next?",
-      "link": "https://www.youtube.com/watch?v=FO0JKklLfuc",
-      "published": "2026-11-28T14:36:14+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Two AR-15 Ban Cases at the Supreme Court — What's Next?"
-    },
-    {
       "id": "68ab0e32f4b1abd9",
       "title": "Supreme Court Issues Emergency Election Denial Order With Major Nationwide Implications!",
       "link": "https://www.youtube.com/watch?v=WV1HiL-VdvQ",
@@ -1015,28 +1070,6 @@
       "tldr": "Thomas Comments on SCOTUS 'Gun-Free' Zone Case Denial"
     },
     {
-      "id": "c40edf999639e2bc",
-      "title": "Gallup Shows Little Movement on Gun Policy",
-      "link": "https://www.youtube.com/shorts/nbOlqkCwn5M",
-      "published": "2026-11-20T18:34:14+00:00",
-      "source_id": "the-reload-youtube",
-      "source_name": "The Reload (YouTube)",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Gallup Shows Little Movement on Gun Policy"
-    },
-    {
-      "id": "656e8b67d1291dfc",
-      "title": "SCOTUS Rejects Gun-Free Zone Case, But Justice Thomas Draws a Blueprint for Future Challenges",
-      "link": "https://www.youtube.com/watch?v=0iZi1vf84bc",
-      "published": "2026-11-20T18:23:53+00:00",
-      "source_id": "the-reload-youtube",
-      "source_name": "The Reload (YouTube)",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "SCOTUS Rejects Gun-Free Zone Case, But Justice Thomas Draws a Blueprint for Future Challenges"
-    },
-    {
       "id": "88990eb836fea6a8",
       "title": "Illinois: FOID Package Passes Senate, Now Heads to House",
       "link": "https://www.nraila.org/articles/20261120/illinois-foid-package-passes-senate-now-heads-to-house",
@@ -1156,39 +1189,6 @@
       "source_type": "org",
       "category": "Legislation",
       "tldr": "FOR IMMEDIATE RELEASE November 18, 2026 Gun Owners of America’s Aidan Johnston to Testify Before Congress on ATF’s Illegal Gun Registry Springfield, VA – Gun Owners of America (GOA) is proud to…"
-    },
-    {
-      "id": "7f0402e76ac5a3a6",
-      "title": "The worst anti-gun plan for former pro-gun states",
-      "link": "https://saf.org/the-worst-anti-gun-plan-for-former-pro-gun-states/",
-      "published": "2026-11-17T10:46:00+00:00",
-      "source_id": "saf",
-      "source_name": "Second Amendment Foundation",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "by Lee Williams Texas gun owners will soon face nearly three-dozen anti-gun bills during the state’s next legislative session. In Texas … There are the usual bills that the gun banners always trot…"
-    },
-    {
-      "id": "2f316a6858d20ce7",
-      "title": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Sought",
-      "link": "https://www.youtube.com/watch?v=EE3avAurPsY",
-      "published": "2026-11-17T01:00:01+00:00",
-      "source_id": "armed-scholar",
-      "source_name": "Armed Scholar",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Sought"
-    },
-    {
-      "id": "ef1c238b480320d7",
-      "title": "Does Connecticut's AR-15 Ban Defense at SCOTUS Misrepresent History? (Ft. 2A Lawyer Alan Beck)",
-      "link": "https://www.youtube.com/watch?v=uwN29lpC0r8",
-      "published": "2026-11-16T13:00:07+00:00",
-      "source_id": "the-reload-youtube",
-      "source_name": "The Reload (YouTube)",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "Does Connecticut's AR-15 Ban Defense at SCOTUS Misrepresent History? (Ft. 2A Lawyer Alan Beck)"
     },
     {
       "id": "e220224014401ed0",
