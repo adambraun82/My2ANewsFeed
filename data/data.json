@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-05T02:11:03.232805+00:00",
-  "item_count": 134,
+  "generated_at": "2026-12-05T12:43:39.224834+00:00",
+  "item_count": 131,
   "items": [
+    {
+      "id": "7aee69e06da3caab",
+      "title": "How Guns Shaped Every Chapter of American History",
+      "link": "https://www.youtube.com/watch?v=P2-ooDKZidk",
+      "published": "2026-12-05T02:12:32+00:00",
+      "source_id": "guns-gadgets",
+      "source_name": "Guns & Gadgets",
+      "source_type": "youtube",
+      "category": "Video",
+      "tldr": "How Guns Shaped Every Chapter of American History"
+    },
     {
       "id": "62bf01f880bd28ca",
       "title": "Supreme Court 9-0 Unanimous Decision Creates Immediate Constitutional Commerce Clause Challenge!",
@@ -279,7 +290,7 @@
     },
     {
       "id": "dd3f36d4b7a68d5d",
-      "title": "The Supreme Court Just Revealed Their Next Target… Your Magazines?",
+      "title": "Update: The AR-15 Hearing Just Exposed What's Coming for Your Magazines",
       "link": "https://www.youtube.com/watch?v=Vm7uEL8pB4A",
       "published": "2026-12-03T17:12:30+00:00",
       "source_id": "atty-tom-grieve",
@@ -707,17 +718,6 @@
       "tldr": "Unanimous Suppressor & NFA Ruling Drops Immediately After Bad Precedent Trap! SCOTUS Review Sought!"
     },
     {
-      "id": "3600633ccb6acdd7",
-      "title": "GUT CHECK TIME: The Founding Father's Warning Every Gun Owner Needs to Hear",
-      "link": "https://www.youtube.com/watch?v=onOA-fRavTI",
-      "published": "2026-11-29T22:35:25+00:00",
-      "source_id": "guns-gadgets",
-      "source_name": "Guns & Gadgets",
-      "source_type": "youtube",
-      "category": "Video",
-      "tldr": "GUT CHECK TIME: The Founding Father's Warning Every Gun Owner Needs to Hear"
-    },
-    {
       "id": "547926efd2f96ecd",
       "title": "SCOTUS Takes on Connecticut's AR-15 Ban! | 2A News, NICS & Gun Rights",
       "link": "https://www.youtube.com/watch?v=HmzGa4EjneI",
@@ -1068,39 +1068,6 @@
       "source_type": "youtube",
       "category": "Video",
       "tldr": "Thomas Comments on SCOTUS 'Gun-Free' Zone Case Denial"
-    },
-    {
-      "id": "88990eb836fea6a8",
-      "title": "Illinois: FOID Package Passes Senate, Now Heads to House",
-      "link": "https://www.nraila.org/articles/20261120/illinois-foid-package-passes-senate-now-heads-to-house",
-      "published": "2026-11-20T17:32:41+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "This week, the Illinois Senate passed House Bill 3739 (Senate Floor Amendment No. 2) by a vote of 44-8."
-    },
-    {
-      "id": "edc82186f3d0f20f",
-      "title": "Minnesota: Gun Control Wish List Looms on the Horizon for 2027 Session",
-      "link": "https://www.nraila.org/articles/20261120/minnesota-gun-control-wish-list-looms-on-the-horizon-for-2027-session",
-      "published": "2026-11-20T16:35:48+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "Legislation",
-      "tldr": "In the wake of the 2026 election, anti-gun radicals now hold a legislative trifecta in Minnesota, with Governor-Elect Klobuchar, Senate Majority Leader Murphy, and incoming Speaker Stephenson all…"
-    },
-    {
-      "id": "173b3c73994920e1",
-      "title": "New Mexico Attorney General Agrees to Stipulated Preliminary Injunction in NRA Challenge to Seven-Day Waiting Period",
-      "link": "https://www.nraila.org/articles/20261120/new-mexico-attorney-general-agrees-to-stipulated-preliminary-injunction-in-nra-challenge-to-seven-day-waiting-period",
-      "published": "2026-11-20T15:45:22+00:00",
-      "source_id": "nra-ila",
-      "source_name": "NRA-ILA",
-      "source_type": "org",
-      "category": "Court Case",
-      "tldr": "Yesterday, the parties in the National Rifle Association’s challenge to New Mexico’s seven-day waiting period for firearm purchases filed a Joint Motion for Entry of Stipulated Injunction in NSSF v…"
     },
     {
       "id": "0acd627b173dc244",
